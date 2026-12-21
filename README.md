@@ -1,20 +1,42 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# PRESTIGE Real Estate
 
-# Run and deploy your AI Studio app
+A Parisian haute-couture inspired luxury real estate portfolio built with **React**, **TypeScript**, **Framer Motion**, **Vite**, and an integrated **Google Gemini** (`@google/genai`) AI chat assistant.
 
-This contains everything you need to run your app locally.
+## Key Components
 
-View your app in AI Studio: https://ai.studio/apps/drive/1Dx1jAZXRG6aLuvPFTWM08v5PRAOOXgND
+- `components/AIChat.tsx` & `services/geminiService.ts` — Gemini-powered property concierge assistant.
+- `components/ArtistCard.tsx` — Curated listing/feature card.
+- `components/FluidBackground.tsx` — Animated ambient background.
+- `components/CustomCursor.tsx` & `components/GlitchText.tsx` — Visual polish and typography effects.
 
-## Run Locally
+## Getting Started
 
-**Prerequisites:**  Node.js
+### Prerequisites
 
+- Node.js (v18+ recommended)
+- A Google Gemini API key (for the AI chat assistant)
+
+### Setup & Run
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Create a `.env.local` file with your API key:
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key_here
+   ```
+3. Start the dev server:
+   ```bash
+   npm run dev
+   ```
+4. Build for production:
+   ```bash
+   npm run build
+   ```
+
+## Tech Stack
+
+- **React 19**, **TypeScript 5.8**, **Vite 6**
+- **Framer Motion**, **Lucide Icons**
+- **@google/genai**
